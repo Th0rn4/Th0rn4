@@ -4,22 +4,19 @@ I build apps, tools and automations, mostly for my own life first. BSc IT from N
 
 ## 🚀 Some cool projects
 
-#### 🦀 Clawd Buddy [![View](https://img.shields.io/badge/-View-lightgrey)](https://github.com/Th0rn4/clawd-buddy)
-A little pixel Clawd that lives on top of your Mac windows. Drag him, throw him, he parachutes, glides and rockets his way back. Gets busy when Claude Code is working. One-line install.
+<a href="https://github.com/Th0rn4/clawd-buddy"><img align="right" src="https://raw.githubusercontent.com/Th0rn4/clawd-buddy/main/docs/gifs/drag.gif" width="220" alt="Clawd Buddy being dragged and thrown"></a>
 
-<a href="https://github.com/Th0rn4/clawd-buddy"><img src="https://raw.githubusercontent.com/Th0rn4/clawd-buddy/main/docs/gifs/drag.gif" width="420" alt="Clawd Buddy being dragged and thrown"></a>
+**🦀 [Clawd Buddy](https://github.com/Th0rn4/clawd-buddy)**: a little pixel Clawd that lives on top of your Mac windows. Drag him, throw him, he parachutes back. Gets busy when Claude Code is working. One-line install.
 
-#### 🖥️ SM Files [![View](https://img.shields.io/badge/-View-lightgrey)](https://github.com/Th0rn4/simple-mac-files)
-A Mac app that files things for you. Pick where each file type should go and it lands there, no sorting by hand.
+**🖥️ [SM Files](https://github.com/Th0rn4/simple-mac-files)**: a Mac app that files things for you. Pick where each file type goes and it lands there.
 
-#### 🎬 Video uploading and streaming app [![View](https://img.shields.io/badge/-View-lightgrey)](https://github.com/Th0rn4/BoS-CMPG323)
-A full-stack MERN app for uploading and streaming video, built in React as a team project at NWU. Got a 90% average.
+**🎬 [Video streaming app](https://github.com/Th0rn4/BoS-CMPG323)**: full-stack MERN app for uploading and streaming video. Team project at NWU, 90% average.
 
-#### ⛅️ Weather app [![View](https://img.shields.io/badge/-View-lightgrey)](https://github.com/Th0rn4/MinimalWeatherApp)
-A minimal weather app built to learn APIs. Uses your location for the current, high and low temperature.
+**⛅️ [Weather app](https://github.com/Th0rn4/MinimalWeatherApp)**: minimal weather app built to learn APIs.
 
-#### 🎴 Flip flashcards [![View](https://img.shields.io/badge/-View-lightgrey)](https://github.com/Th0rn4/simple-flip-flashcards)
-A tiny Flutter app for studying, with a card-flip animation to reveal the answer.
+**🎴 [Flip flashcards](https://github.com/Th0rn4/simple-flip-flashcards)**: a tiny Flutter study app with a card-flip animation.
+
+<br clear="right">
 
 ## 🪚 Tools & languages
 
